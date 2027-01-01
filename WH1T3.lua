@@ -1,3 +1,7 @@
+---Wait until room is changed because thats how it is in the OG script
+game.ReplicatedStorage.GameData.LatestRoom.Changed:Wait()
+
+--- Main WH1T3 script
 local function wh1t3spawn()
     local _TweenService = game:GetService('TweenService')
     local v2 = TweenInfo.new(2)
